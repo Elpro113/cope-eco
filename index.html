@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#173c31">
+<meta name="description" content="COPE ECO — propuesta de cooperativa ecológica escolar para impulsar reforestación, reciclaje y acción comunitaria en República Dominicana.">
+<title>COPE ECO — Cooperar para transformar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#173c31;--forest2:#214d3e;--sage:#dce7d2;--sage2:#eef2e9;--cream:#f8f7f2;--paper:#fff;--ink:#1e2b25;--muted:#68756d;--line:#e5e9e1;--gold:#c5a56a;--shadow:0 22px 60px rgba(20,50,39,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",Arial,sans-serif;line-height:1.65}img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1180px,91.5%);margin:auto}
+.announcement{background:#102c24;color:#dce6dc;font-size:10px;letter-spacing:.15em;text-transform:uppercase}.announcement .wrap{display:flex;justify-content:space-between;gap:18px;padding:9px 0}
+header{height:78px;background:rgba(23,60,49,.98);color:white;position:sticky;top:0;z-index:50;border-bottom:1px solid #ffffff20;backdrop-filter:blur(14px)}.nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px;font-family:Manrope,sans-serif;font-size:18px;font-weight:800;letter-spacing:.12em}.brand-symbol{width:39px;height:39px;border:1px solid #b9ceaa;border-radius:50%;display:grid;place-items:center;color:#c5d7a5;font-size:22px}.brand-sub{display:block;font:600 8px "DM Sans",sans-serif;letter-spacing:.2em;color:#b8cbbd;margin-top:-3px}nav{display:flex;align-items:center;gap:26px;font-size:12px;color:#e1e9e3}nav a{transition:color .2s}nav a:hover{color:#c5d7a5}.nav-action{padding:11px 16px;background:#c5d7a5;color:#173c31;border-radius:2px;font-size:11px;font-weight:800;letter-spacing:.03em}.menu{display:none;border:1px solid #ffffff55;background:transparent;color:white;padding:8px 11px;border-radius:3px}
+.hero{background:var(--forest);color:white;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,37,29,.96) 0%,rgba(16,49,37,.89) 45%,rgba(16,49,37,.22) 100%);z-index:1}.hero-photo{position:absolute;inset:0 0 0 34%;width:66%;height:100%;object-fit:cover;object-position:center 42%;opacity:.8}.hero .wrap{position:relative;z-index:2}.hero-content{max-width:700px;padding:108px 0 102px}.eyebrow{display:flex;align-items:center;gap:10px;color:#c5d7a5;font-size:10px;letter-spacing:.2em;text-transform:uppercase;font-weight:800}.eyebrow:before{content:"";width:28px;height:1px;background:var(--gold)}h1,h2,h3,p{margin-top:0}h1{font:500 clamp(48px,6.6vw,82px)/1.02 "Playfair Display",Georgia,serif;letter-spacing:-.04em;margin:22px 0 20px;max-width:730px}.hero-lead{font-size:16px;line-height:1.8;color:#e1e9e2;max-width:570px}.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 20px;border-radius:2px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;font-weight:800;border:1px solid transparent;cursor:pointer;transition:transform .2s,background .2s}.btn:hover{transform:translateY(-2px)}.btn-primary{background:#c5d7a5;color:#173c31}.btn-ghost{border-color:#ffffff75;color:white;background:#ffffff08}.hero-foot{font-size:10px;letter-spacing:.1em;color:#c1d1c5;margin-top:25px}
+.trust{background:white;border-bottom:1px solid var(--line)}.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);padding:21px 0}.trust-item{padding:4px 25px;border-right:1px solid var(--line)}.trust-item:first-child{padding-left:0}.trust-item:last-child{border:0}.trust-item strong{display:block;color:var(--forest);font:700 12px Manrope,sans-serif}.trust-item span{font-size:11px;color:var(--muted)}
+section{padding:86px 0}.section-head{max-width:730px;margin-bottom:40px}.section-head.center{text-align:center;margin-left:auto;margin-right:auto}.section-head.center .eyebrow{justify-content:center}.section-head h2{font:500 clamp(34px,4.3vw,52px)/1.12 "Playfair Display",Georgia,serif;color:var(--forest);letter-spacing:-.025em;margin:13px 0 15px}.section-head p{font-size:14px;color:var(--muted);margin:0}.eyebrow.dark{color:#6b865e}
+.intro-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:65px;align-items:center}.intro-copy h2{font:500 clamp(35px,4vw,50px)/1.12 "Playfair Display",Georgia,serif;color:var(--forest);margin:13px 0 18px}.intro-copy p{color:var(--muted);font-size:14px}.checklist{display:grid;gap:15px;margin-top:25px}.check-row{display:flex;gap:13px}.check-icon{width:26px;height:26px;flex:none;border-radius:50%;background:#e2eadb;color:#416344;display:grid;place-items:center;font-size:13px;font-weight:800}.check-row strong{display:block;font-size:13px;color:var(--forest)}.check-row span{display:block;font-size:12px;color:var(--muted)}
+.photo-stack{position:relative;padding:0 26px 28px 0}.photo-stack img{width:100%;height:420px;object-fit:cover;object-position:center;border-radius:2px;box-shadow:var(--shadow)}.photo-stack:after{content:"";position:absolute;z-index:-1;right:0;bottom:0;width:65%;height:55%;border:1px solid var(--gold)}.photo-caption{position:absolute;left:-20px;bottom:48px;background:var(--forest);color:white;padding:17px 20px;max-width:225px;box-shadow:var(--shadow)}.photo-caption b{display:block;font:500 20px "Playfair Display",serif}.photo-caption span{font-size:9px;letter-spacing:.13em;color:#c7d7c6;text-transform:uppercase}
+.kpi-band{background:#edf1e8}.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.kpi{background:white;padding:23px 21px;border:1px solid #e4e9df;min-height:150px}.kpi-label{font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:#74816f;font-weight:800}.kpi-value{font:500 39px "Playfair Display",serif;color:var(--forest);margin:11px 0 1px}.kpi-desc{font-size:11px;color:var(--muted)}.projection-note{margin:18px 0 0;text-align:center;font-size:11px;color:#758078}
+.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.project-card{background:white;border:1px solid var(--line);overflow:hidden}.project-img{height:225px;overflow:hidden;background:#dfe8d8}.project-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s}.project-card:hover .project-img img{transform:scale(1.04)}.project-info{padding:22px 22px 24px}.project-type{font-size:9px;letter-spacing:.15em;text-transform:uppercase;color:#728a61;font-weight:800}.project-info h3{font:500 24px "Playfair Display",serif;color:var(--forest);margin:8px 0}.project-info p{font-size:12px;color:var(--muted);margin:0}.photo-credit{font-size:9px;color:#8a938c;margin-top:12px}.photo-credit a{text-decoration:underline}
+.finance{background:var(--forest);color:white}.finance .section-head h2{color:white}.finance .section-head p{color:#d0ddd3}.finance .eyebrow{color:#c5d7a5}.finance-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:24px;align-items:stretch}.fund-card{background:#214d3e;border:1px solid #ffffff24;padding:30px}.fund-kicker{font-size:10px;text-transform:uppercase;letter-spacing:.16em;color:#c5d7a5;font-weight:800}.fund-amount{font:500 47px "Playfair Display",serif;margin:10px 0 3px}.fund-desc{font-size:12px;color:#d5e1d8}.progress-track{height:9px;background:#ffffff25;margin:24px 0 9px}.progress-fill{height:100%;width:0;background:#c5d7a5}.progress-label{display:flex;justify-content:space-between;color:#d8e4db;font-size:10px}.fund-foot{font-size:10px;color:#b7cbbd;margin-top:22px;border-top:1px solid #ffffff22;padding-top:15px}
+.allocation{background:#fff;color:var(--ink);padding:29px}.allocation h3{font:500 24px "Playfair Display",serif;color:var(--forest);margin:0 0 6px}.allocation>p{font-size:11px;color:var(--muted);margin-bottom:23px}.alloc-row{margin:17px 0}.alloc-label{display:flex;justify-content:space-between;gap:12px;font-size:11px;margin-bottom:7px}.alloc-label strong{color:var(--forest)}.alloc-track{height:8px;background:#edf0e9}.alloc-track i{display:block;height:100%;background:#6f8c60}.alloc-row:nth-of-type(3) i{background:#b3bd8c}.alloc-row:nth-of-type(4) i{background:#c6a96d}.alloc-row:nth-of-type(5) i{background:#8ca9a0}.allocation small{display:block;border-top:1px solid var(--line);padding-top:13px;color:var(--muted);font-size:10px}
+.calculator{background:#f1f3ed}.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.calc-box{background:white;border:1px solid var(--line);padding:28px;box-shadow:var(--shadow)}.calc-box label{display:block;font-size:12px;font-weight:700;color:var(--forest);margin-bottom:12px}.calc-value{font:500 33px "Playfair Display",serif;color:var(--forest);margin-bottom:15px}.calc-box input[type=range]{width:100%;accent-color:#55764c}.range-ends{display:flex;justify-content:space-between;font-size:10px;color:var(--muted)}.calc-result{margin-top:23px;background:#edf2e8;padding:17px}.calc-result strong{display:block;font:500 24px "Playfair Display",serif;color:var(--forest)}.calc-result span{font-size:11px;color:var(--muted)}.calc-copy h2{font:500 39px/1.12 "Playfair Display",serif;color:var(--forest);margin:12px 0}.calc-copy p{font-size:13px;color:var(--muted)}.calc-warning{font-size:10px!important;color:#7b6840!important;margin-top:16px}
+.benefit-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.benefit{border-top:2px solid #9aae87;padding:18px 12px 10px 0}.benefit-icon{font-size:20px}.benefit h3{font:600 14px Manrope,sans-serif;color:var(--forest);margin:11px 0 6px}.benefit p{font-size:11px;color:var(--muted);margin:0}
+.roadmap{background:#edf1e8}.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid #cbd6c5}.phase{position:relative;padding:24px 22px 0 0}.phase:before{content:"";position:absolute;top:-5px;left:0;width:9px;height:9px;border-radius:50%;background:#68875c;box-shadow:0 0 0 5px #edf1e8}.phase small{font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:#6f895f;font-weight:800}.phase h3{font:500 22px "Playfair Display",serif;color:var(--forest);margin:9px 0}.phase p{font-size:11px;color:var(--muted)}
+.cta{background:linear-gradient(120deg,#173c31,#285b45);color:white;text-align:center;padding:75px 20px}.cta .eyebrow{justify-content:center}.cta h2{font:500 clamp(35px,4.5vw,53px)/1.1 "Playfair Display",serif;margin:16px 0}.cta p{max-width:640px;margin:0 auto 25px;color:#d6e1d8;font-size:13px}
+.disclaimer{background:#fff8e9;border:1px solid #eadcb8;padding:17px 19px;color:#675735;font-size:11px;margin-top:28px}.disclaimer strong{color:#463a1e}
+footer{background:#102c24;color:#dce6dc;padding:30px 0}.footer{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.footer-brand{font:800 16px Manrope,sans-serif;letter-spacing:.12em}.footer-brand small{display:block;font:600 8px "DM Sans",sans-serif;letter-spacing:.18em;color:#a9bdb0}.footer-note{font-size:10px;color:#a9bdb0}
+@media(max-width:900px){.hero-content{padding:85px 0}.intro-grid{gap:35px}.kpis{grid-template-columns:repeat(2,1fr)}.finance-grid{grid-template-columns:1fr}.benefit-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:680px){.announcement .wrap span:last-child{display:none}header{height:68px}.nav{height:68px}nav{display:none;position:absolute;top:68px;left:0;right:0;padding:20px 5%;background:var(--forest);flex-direction:column;align-items:flex-start;gap:17px}.nav.open nav{display:flex}.nav-action{display:none}.menu{display:block}.hero:before{background:linear-gradient(90deg,rgba(12,37,29,.94),rgba(16,49,37,.65))}.hero-photo{width:100%;left:0;opacity:.45}.hero-content{padding:68px 0}.hero-lead{font-size:14px}.trust-grid{grid-template-columns:1fr;gap:12px}.trust-item{padding:7px 0 12px;border-right:0;border-bottom:1px solid var(--line)}.trust-item:last-child{border:0}.intro-grid,.calc-grid{grid-template-columns:1fr}.photo-stack{margin:10px 0 0 18px}.photo-stack img{height:330px}.photo-caption{left:-18px;bottom:35px}.project-grid{grid-template-columns:1fr}.project-img{height:220px}section{padding:65px 0}.kpis{gap:9px}.kpi{padding:17px 14px;min-height:130px}.kpi-value{font-size:33px}.timeline{grid-template-columns:1fr;gap:15px}.phase{padding-bottom:5px}.benefit-grid{grid-template-columns:1fr 1fr}.footer{align-items:flex-start;flex-direction:column}}
+@media(max-width:390px){.benefit-grid{grid-template-columns:1fr}.kpi-value{font-size:29px}}
+</style>
+</head>
+<body>
+<div class="announcement"><div class="wrap"><span>República Dominicana · Propuesta institucional</span><span>Cooperación · Naturaleza · Comunidad</span></div></div>
+<header><div class="wrap nav" id="nav">
+<a class="brand" href="#inicio"><span class="brand-symbol">♧</span><span>COPE ECO<span class="brand-sub">COOPERATIVA ECOLÓGICA</span></span></a>
+<nav><a href="#propuesta">La propuesta</a><a href="#impacto">Impacto</a><a href="#proyectos">Proyectos</a><a href="#finanzas">Financiación</a><a href="#contacto">Contacto</a></nav>
+<a class="nav-action" href="#finanzas">Ver plan de financiación ↗</a><button class="menu" onclick="document.getElementById('nav').classList.toggle('open')" aria-label="Abrir menú">☰</button>
+</div></header>
+<main>
+<section class="hero" id="inicio">
+<img class="hero-photo" src="https://images.pexels.com/photos/5029923/pexels-photo-5029923.jpeg?auto=compress&cs=tinysrgb&w=1800" alt="Voluntarios plantando un árbol en equipo" fetchpriority="high">
+<div class="wrap"><div class="hero-content">
+<div class="eyebrow">Una iniciativa de impacto comunitario</div>
+<h1>El futuro que queremos se construye juntos.</h1>
+<p class="hero-lead">COPE ECO propone convertir la colaboración en acciones ambientales concretas: reforestar, recuperar espacios públicos y reducir los residuos plásticos en nuestras comunidades.</p>
+<div class="hero-actions"><a class="btn btn-primary" href="#propuesta">Conocer la propuesta&nbsp; ↗</a><a class="btn btn-ghost" href="#impacto">Ver metas de impacto</a></div>
+<div class="hero-foot">PRESENTACIÓN INSTITUCIONAL · PROYECTO ESCOLAR SIMULADO</div>
+</div></div></section>
+<div class="trust"><div class="wrap trust-grid">
+<div class="trust-item"><strong>Propósito medible</strong><span>Objetivos concretos para cada actividad.</span></div>
+<div class="trust-item"><strong>Gestión transparente</strong><span>Presupuesto y uso de recursos documentados.</span></div>
+<div class="trust-item"><strong>Compromiso local</strong><span>Acciones pensadas para la comunidad.</span></div>
+</div></div>
+
+<section id="propuesta"><div class="wrap intro-grid">
+<div class="intro-copy"><div class="eyebrow dark">01 / Nuestra propuesta</div><h2>Cooperar para transformar el entorno.</h2>
+<p>COPE ECO es una propuesta de cooperativa ecológica creada para una representación escolar. Su modelo plantea reunir apoyo de colaboradores y destinarlo a proyectos ambientales con metas, presupuesto y seguimiento.</p>
+<p>No se trata solo de recaudar: se trata de explicar qué necesidad queremos atender, cómo se utilizarían los recursos y qué resultados esperamos conseguir.</p>
+<div class="checklist">
+<div class="check-row"><span class="check-icon">✓</span><div><strong>Objetivos definidos</strong><span>Cada iniciativa parte de una necesidad identificada.</span></div></div>
+<div class="check-row"><span class="check-icon">✓</span><div><strong>Presupuesto planificado</strong><span>Materiales, logística y responsables antes de ejecutar.</span></div></div>
+<div class="check-row"><span class="check-icon">✓</span><div><strong>Resultados documentados</strong><span>Fotografías, cantidades, fechas y reporte final.</span></div></div>
+</div></div>
+<div class="photo-stack"><img src="https://images.pexels.com/photos/9543414/pexels-photo-9543414.jpeg?auto=compress&cs=tinysrgb&w=1100" alt="Voluntarios recogiendo residuos en un bosque" loading="lazy"><div class="photo-caption"><b>Acciones que dejan huella.</b><span>Trabajo comunitario y responsabilidad ambiental</span></div></div>
+</div></section>
+
+<section class="kpi-band" id="impacto"><div class="wrap">
+<div class="section-head center"><div class="eyebrow dark">02 / Indicadores de impacto</div><h2>Un primer proyecto. Metas claras.</h2><p>Objetivos propuestos para una fase piloto de 90 días. No son resultados ya alcanzados.</p></div>
+<div class="kpis">
+<div class="kpi"><div class="kpi-label">Reforestación</div><div class="kpi-value">100</div><div class="kpi-desc">árboles como meta de siembra</div></div>
+<div class="kpi"><div class="kpi-label">Residuos</div><div class="kpi-value">250 kg</div><div class="kpi-desc">de plástico como meta de recogida</div></div>
+<div class="kpi"><div class="kpi-label">Comunidad</div><div class="kpi-value">3</div><div class="kpi-desc">jornadas de limpieza propuestas</div></div>
+<div class="kpi"><div class="kpi-label">Participación</div><div class="kpi-value">50</div><div class="kpi-desc">participantes como objetivo</div></div>
+</div><p class="projection-note">Metas ilustrativas sujetas a permisos, cotizaciones, disponibilidad de voluntarios y evaluación del lugar.</p>
+</div></section>
+
+<section id="proyectos"><div class="wrap">
+<div class="section-head"><div class="eyebrow dark">03 / Líneas de acción</div><h2>Proyectos con impacto visible.</h2><p>Actividades que pueden planificarse, ejecutarse y documentarse con la participación de la comunidad.</p></div>
+<div class="project-grid">
+<article class="project-card"><div class="project-img"><img src="https://images.pexels.com/photos/5029923/pexels-photo-5029923.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Grupo de personas plantando un árbol" loading="lazy"></div><div class="project-info"><div class="project-type">01 · Reforestación</div><h3>Raíces para el futuro</h3><p>Jornadas de siembra con especies adecuadas para la zona y seguimiento para comprobar su adaptación y supervivencia.</p><div class="photo-credit">Fotografía: <a href="https://www.pexels.com/photo/people-planting-plant-together-5029923/" target="_blank" rel="noopener">Anna Shvets / Pexels</a></div></div></article>
+<article class="project-card"><div class="project-img"><img src="https://images.pexels.com/photos/7656742/pexels-photo-7656742.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Voluntarios recogiendo una botella de plástico" loading="lazy"></div><div class="project-info"><div class="project-type">02 · Reciclaje</div><h3>Calles sin plástico</h3><p>Recogida y clasificación de residuos en espacios acordados, con entrega de materiales aprovechables a gestores adecuados.</p><div class="photo-credit">Fotografía: <a href="https://www.pexels.com/photo/volunteer-people-picking-up-trash-and-plastics-7656742/" target="_blank" rel="noopener">Thirdman / Pexels</a></div></div></article>
+<article class="project-card"><div class="project-img"><img src="https://images.pexels.com/photos/9543399/pexels-photo-9543399.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Voluntaria recogiendo residuos en un área natural" loading="lazy"></div><div class="project-info"><div class="project-type">03 · Limpieza comunitaria</div><h3>Espacios que inspiran</h3><p>Jornadas organizadas para recuperar áreas comunes y promover hábitos de cuidado del entorno.</p><div class="photo-credit">Fotografía: <a href="https://www.pexels.com/photo/a-cleanup-volunteer-picking-up-recyclables-from-the-ground-9543399/" target="_blank" rel="noopener">Ron Lach / Pexels</a></div></div></article>
+</div></div></section>
+
+<section class="finance" id="finanzas"><div class="wrap">
+<div class="section-head"><div class="eyebrow">04 / Plan de financiación</div><h2>Un presupuesto inicial con destino definido.</h2><p>Ejemplo financiero para explicar en clase cómo COPE ECO organizaría los recursos de un proyecto piloto.</p></div>
+<div class="finance-grid">
+<div class="fund-card"><div class="fund-kicker">Capital inicial propuesto</div><div class="fund-amount">RD$50,000</div><div class="fund-desc">Meta hipotética para organizar una primera fase de actividades ambientales.</div>
+<div class="progress-track"><div class="progress-fill"></div></div><div class="progress-label"><span>Meta de planificación</span><strong>RD$50,000 · 100%</strong></div>
+<div class="fund-foot">No se han recibido aportes. El indicador representa la meta del ejercicio escolar, no dinero recaudado.</div>
+</div>
+<div class="allocation"><h3>¿En qué se utilizaría?</h3><p>Distribución ilustrativa del presupuesto de RD$50,000.</p>
+<div class="alloc-row"><div class="alloc-label"><span>Reforestación y cuidado de árboles</span><strong>35% · RD$17,500</strong></div><div class="alloc-track"><i style="width:35%"></i></div></div>
+<div class="alloc-row"><div class="alloc-label"><span>Recogida y clasificación de residuos</span><strong>30% · RD$15,000</strong></div><div class="alloc-track"><i style="width:30%"></i></div></div>
+<div class="alloc-row"><div class="alloc-label"><span>Educación y sensibilización</span><strong>20% · RD$10,000</strong></div><div class="alloc-track"><i style="width:20%"></i></div></div>
+<div class="alloc-row"><div class="alloc-label"><span>Logística, seguridad y seguimiento</span><strong>15% · RD$7,500</strong></div><div class="alloc-track"><i style="width:15%"></i></div></div>
+<small>Total: 100%. Presupuesto de ejemplo pendiente de cotizaciones y aprobación.</small>
+</div></div>
+</div></section>
+
+<section class="calculator"><div class="wrap calc-grid">
+<div class="calc-copy"><div class="eyebrow dark">05 / Simulador de aportes</div><h2>Visualiza cómo se distribuiría una colaboración.</h2><p>Selecciona una cantidad hipotética y observa cómo se repartiría siguiendo el presupuesto propuesto. Es una simulación educativa, no un sistema de pagos.</p><p class="calc-warning">Los importes y equivalencias son supuestos de clase. No representan una oferta de inversión, participación societaria ni promesa de retorno.</p></div>
+<div class="calc-box"><label for="amount">Aporte hipotético</label><div class="calc-value" id="amountValue">RD$1,000</div><input id="amount" type="range" min="500" max="10000" step="500" value="1000"><div class="range-ends"><span>RD$500</span><span>RD$10,000</span></div>
+<div class="calc-result"><strong id="treesValue">RD$350</strong><span>Asignación ilustrativa a reforestación (35%).</span></div>
+<div class="calc-result"><strong id="cleanupValue">RD$300</strong><span>Asignación ilustrativa a recogida de residuos (30%).</span></div>
+<div class="calc-result"><strong id="educationValue">RD$200</strong><span>Asignación ilustrativa a educación ambiental (20%).</span></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<div class="section-head center"><div class="eyebrow dark">06 / Valor para los colaboradores</div><h2>Más que aportar: participar y conocer los resultados.</h2><p>El valor de esta propuesta es ambiental, educativo y comunitario; no ofrece ganancias financieras.</p></div>
+<div class="benefit-grid">
+<div class="benefit"><div class="benefit-icon">◉</div><h3>Transparencia</h3><p>Resumen de presupuesto, gastos previstos y evidencias de las actividades.</p></div>
+<div class="benefit"><div class="benefit-icon">♧</div><h3>Impacto documentado</h3><p>Metas e indicadores para informar qué se logró y qué debe mejorar.</p></div>
+<div class="benefit"><div class="benefit-icon">↗</div><h3>Participación</h3><p>Invitación a jornadas comunitarias y actividades de educación ambiental.</p></div>
+<div class="benefit"><div class="benefit-icon">✳</div><h3>Reconocimiento</h3><p>Agradecimiento simbólico a colaboradores, siempre con su autorización.</p></div>
+</div></div></section>
+
+<section class="roadmap" id="transparencia"><div class="wrap">
+<div class="section-head"><div class="eyebrow dark">07 / Ejecución y rendición de cuentas</div><h2>Un proceso claro, de principio a fin.</h2><p>La confianza se construye explicando cada etapa y documentando las decisiones.</p></div>
+<div class="timeline">
+<div class="phase"><small>Etapa 01</small><h3>Diagnóstico</h3><p>Elegir el lugar, identificar la necesidad y establecer el objetivo.</p></div>
+<div class="phase"><small>Etapa 02</small><h3>Planificación</h3><p>Solicitar cotizaciones, definir responsables y aprobar el presupuesto.</p></div>
+<div class="phase"><small>Etapa 03</small><h3>Actividad</h3><p>Coordinar la jornada, cuidar la seguridad y registrar evidencias.</p></div>
+<div class="phase"><small>Etapa 04</small><h3>Informe</h3><p>Publicar resultados, gastos documentados y próximos pasos.</p></div>
+</div>
+<div class="disclaimer"><strong>Nota de transparencia:</strong> COPE ECO es una cooperativa ficticia para una tarea escolar. Las metas, cantidades y presupuestos de esta página son simulados y no describen resultados reales. No se reciben inversiones ni pagos, no se ofrecen ganancias y no se solicitan datos financieros. Una actividad real requeriría autorización, supervisión adulta, cotizaciones, coordinación local y medidas de seguridad.</div>
+</div></section>
+
+<section class="cta" id="contacto"><div class="wrap">
+<div class="eyebrow">COPE ECO · República Dominicana</div><h2>El cambio empieza cuando cooperamos.</h2><p>Comparte esta propuesta escolar y abre la conversación sobre cómo podemos cuidar mejor los espacios que compartimos.</p>
+<button class="btn btn-primary" onclick="shareWhatsApp()">Compartir por WhatsApp&nbsp; ↗</button>
+</div></section>
+</main>
+<footer><div class="wrap footer"><div class="footer-brand">COPE ECO<small>COOPERATIVA ECOLÓGICA · PROYECTO EDUCATIVO</small></div><div class="footer-note">Unidos por un futuro más sostenible.</div><div class="footer-note">República Dominicana</div></div></footer>
+<script>
+const slider=document.getElementById("amount");
+const money=n=>"RD$"+Math.round(n).toLocaleString("es-DO");
+function updateCalc(){const n=Number(slider.value);document.getElementById("amountValue").textContent=money(n);document.getElementById("treesValue").textContent=money(n*.35);document.getElementById("cleanupValue").textContent=money(n*.30);document.getElementById("educationValue").textContent=money(n*.20);}
+slider.addEventListener("input",updateCalc);updateCalc();
+function shareWhatsApp(){const msg="Conoce COPE ECO, una propuesta de cooperativa ecológica escolar que promueve reforestación, reciclaje y limpieza comunitaria.";const url=location.protocol==="file:"?"":location.href;window.open("https://wa.me/?text="+encodeURIComponent(msg+(url?" "+url:"")),"_blank","noopener");}
+</script>
+</body>
+</html>
